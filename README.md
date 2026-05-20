@@ -1,5 +1,8 @@
 ## Hi there 👋
+Full-Stack Developer working at mentats.dev | Javascript / Typescript | Turning ideas into production-ready apps
 
+_________
+My older Ruby on Rails experience:
 If you're here to examine my projects, please take look at [Cyberpunk News Rails App](https://github.com/rafalkesik/Cyberpunk_News). It is my second Ruby on Rails project, right after the [Rails Tutorial Sample App](https://github.com/rafalkesik/sample_app/blob/main/README.md).
 
 Before these Rails sites, I made two dynamic WebApps in vanilla JavaScript: https://github.com/rafalkesik/JS_training_website & https://rafalkesik.github.io
