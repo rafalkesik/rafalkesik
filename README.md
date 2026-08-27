@@ -1,15 +1,16 @@
 ## Hi there 👋
-Full-Stack Developer working at mentats.dev | Javascript / Typescript | Turning ideas into production-ready apps
+Full-Stack Developer working at mentats.dev | Javascript / Typescript | Next.js, React | Turning ideas into production-ready apps
 
 _________
-My older Ruby on Rails experience:
-If you're here to examine my projects, please take look at [Cyberpunk News Rails App](https://github.com/rafalkesik/Cyberpunk_News). It is my second Ruby on Rails project, right after the [Rails Tutorial Sample App](https://github.com/rafalkesik/sample_app/blob/main/README.md).
+If you're here to examine my projects, please take look at my Next.js (React.js) project: [Bookingowy App](https://github.com/rafalkesik/bookingowy).
+You can view it live at: https://bookingowy.vercel.app/.
 
-Before these Rails sites, I made two dynamic WebApps in vanilla JavaScript: https://github.com/rafalkesik/JS_training_website & https://rafalkesik.github.io
+My previous Ruby on Rails projects are: [Cyberpunk News Rails App](https://github.com/rafalkesik/Cyberpunk_News), and [Rails Tutorial Sample App](https://github.com/rafalkesik/sample_app/blob/main/README.md).
 
-- 🌱 **I’m currently developing a new Ruby on Rails project: [Cyberpunk News](https://github.com/rafalkesik/Cyberpunk_News)**
-- 🌱 I've learned Ruby through *Learn Enough™ Rails 7 to Be Dangerous* course.
-- 👯 I’m collaborating with [@qnsi](https://github.com/qnsi) to upskill my development & collaboration skills
+Before these Rails sites, I made two dynamic WebApps in vanilla JavaScript as part of Learn Enough JS to be Dangerous: https://github.com/rafalkesik/JS_training_website & https://rafalkesik.github.io
+
+- 🌱 **I’m currently developing private Next.js project: [Bookingowy App](https://github.com/rafalkesik/bookingowy)**
+- 👥 I’m collaborating with [@qnsi](https://github.com/qnsi) at mentats.dev B2B projects.
 - 💬 Ask me about IT Project Management, Agile fundamentals & Agile Crisis.
 - 📫 How to reach me: https://www.linkedin.com/in/rafal-kesik/
-- ⚡ Current source of inspiration: David Goggins
+- ⚡ Current source of inspiration: journaling.
